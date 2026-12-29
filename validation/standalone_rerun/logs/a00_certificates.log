@@ -1,0 +1,44 @@
+exit 0 | own log identical | v2.1 log identical | Article_3/stability_proof_v1.1/crossing: gap.py
+exit 0 | own log identical | v2.1 log identical | Article_3/stability_proof_v1.1/crossing: check_endpoints.py
+exit 0 | own log identical | v2.1 log identical | Article_3/stability_proof_v1.1/crossing: verify_uniform_signs.py
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_v1.2: gap.py
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_v1.2: check_existence.py
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_v1.2: check_signs.py
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/center_phase_certificate: gap.py
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/center_phase_certificate: check_existence.py
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/center_phase_certificate: check_signs.py
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/branch_certificate: check_segment.py 0
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/branch_certificate: gap_segment.py 0
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/branch_certificate: check_segment.py 1
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/branch_certificate: gap_segment.py 1
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/branch_certificate: check_segment.py 2
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/branch_certificate: gap_segment.py 2
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/branch_certificate: check_segment.py 3
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/branch_certificate: gap_segment.py 3
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/branch_certificate: check_segment.py 4
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/branch_certificate: gap_segment.py 4
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/branch_certificate: check_segment.py 5
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/branch_certificate: gap_segment.py 5
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/branch_certificate: check_segment.py 6
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/branch_certificate: gap_segment.py 6
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/branch_certificate: check_segment.py 7
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/branch_certificate: gap_segment.py 7
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/branch_certificate: check_branch_bounds.py
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/crossing_certificate: check_D_brackets.py
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/crossing_certificate: check_B_endpoints.py 0
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/crossing_certificate: check_B_endpoints.py 16
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/crossing_certificate: check_A_endpoints.py 0
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/crossing_certificate: check_A_endpoints.py 16
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/crossing_certificate: check_uniform_D.py
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/narrowed_crossing: check_D_nodes.py
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/narrowed_crossing: check_B_nodes.py 6
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/narrowed_crossing: check_B_nodes.py 13
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/narrowed_crossing: check_A_nodes.py 6
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/narrowed_crossing: check_A_nodes.py 13
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/narrowed_crossing: check_A_charge.py
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/uniform_response: check_midpoint_uniform.py 7
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/uniform_response: check_midpoint_uniform.py 9
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/uniform_response: check_midpoint_uniform.py 11
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/uniform_response: check_midpoint_uniform.py 13
+exit 0 | own log identical | v2.1 log identical | Article_4_equal_D_stiffness_v0.8/uniform_response: check_A_uniform.py
+exit code 0: 43/43; identical to the certificate's own log: 43/43; identical to the v2.1 log section: 43/43

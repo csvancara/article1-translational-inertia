@@ -1,0 +1,408 @@
+All bundle SHA256 checks passed.
+
+>>> Article_3/stability_proof_v1.1/crossing: gap.py 
+exact global row-norm bound < 7; exterior V > .05; actual bounds (display): 1.7583924763909506 0.10567610778067257
+parity 1 bc D threshold -3/200 negative pivots 1 min |pivot| lower 10.010018008161 max pivot interval width 1.10757524168e-23
+parity 1 bc N threshold -69/5000 negative pivots 1 min |pivot| lower 0.3456534285806508 max pivot interval width 3.056060417619e-23
+parity 1 bc D threshold 3/200 negative pivots 1 min |pivot| lower 30.916704887253967 max pivot interval width 2.9306298609e-25
+parity 1 bc N threshold 81/5000 negative pivots 1 min |pivot| lower 0.2991255099003123 max pivot interval width 1.16704544648e-24
+parity 0 bc D threshold -3/200 negative pivots 1 min |pivot| lower 9.241784308804407 max pivot interval width 1.352133492993e-23
+parity 0 bc N threshold -69/5000 negative pivots 1 min |pivot| lower 0.3456534282252463 max pivot interval width 1.18166227871e-24
+parity 0 bc D threshold 3/200 negative pivots 2 min |pivot| lower 0.5397574792274056 max pivot interval width 2.0542727602719717e-15
+parity 0 bc N threshold 81/5000 negative pivots 2 min |pivot| lower 0.29912575449999745 max pivot interval width 5.918633864058333e-18
+CERTIFIED: continuum counts below -.015,+.015: sector even/odd 1,1; odd/even 1,2.
+
+>>> Article_3/stability_proof_v1.1/crossing: check_endpoints.py 
+endpoint/center 0.9456819948157 res 3.132382824087403e-08 sup 0.2584036779195584 0.16770421054530585 Q E 0.824785471128935 0.8192767125503915 G 0.039291942918173166
+endpoint/center 0.9456869948157 res 3.133046832108734e-08 sup 0.25838833576680914 0.16770059394917824 Q E 0.8247168434131371 0.8192118123836475 G 0.039287819162387445
+endpoint/center 0.9456919948157 res 3.1310765440876695e-08 sup 0.2583729939165245 0.16769697661555863 Q E 0.8246482170852873 0.8191469131863327 G 0.03928369574973674
+diff 5.42083433489668e-05 1.709688189020128e-05 9.344546134216813e-06
+diff 5.4205535547771095e-05 1.7095019507014563e-05 9.344469945671188e-06
+H1 diff 5.680549293774041e-05
+H1 diff 5.6802152910999884e-05
+uniform residual bound 4.53e-08 contraction 0.24795 r 6e-06 gap 0.01239
+CERTIFIED endpoint 0.9456819948157 E_B-E_A at same exact Q: -2.8404510356546943e-06 -1.976159805932652e-06 error 4.321456148610212e-07
+CERTIFIED endpoint 0.9456919948157 E_B-E_A at same exact Q: 1.9759651991293435e-06 2.840256433904205e-06 error 4.3214561738743064e-07
+CERTIFIED A: L_a > .004 I on the entire charge interval.
+
+>>> Article_3/stability_proof_v1.1/crossing: verify_uniform_signs.py 
+N A G FA D Q E 0.8720822512462085 0.33048780859577676 0.039287819162387445 0.015987754619288468 0.8831628308608013 0.8247168434131371 0.8192118123836475
+q res 1.0489556692046379e-05 norm 10.841387918485847 H1 norm 11.360764614757782 source 1.7662661104389223 ip -14.597486695892513 slope -13.725404444646305
+p res 1.1612210379328946e-05 norm 3.955345476813223 H1 norm 4.124831029375327 source 0.624994432871758 ip -2.309922549742462 slope -1.426759718881661
+CERTIFIED UNIFORM q -17.920373567648728 -9.530435321643884 error 4.194969123002421
+CERTIFIED UNIFORM p -1.9735820212222583 -0.8799374165410637 error 0.5468223023405973
+
+>>> Article_4_equal_D_v1.2: gap.py 
+exact global row-norm bound < 7; exterior V > .05; actual bounds (display): 1.5560060462674026 0.0974573178248338
+parity 1 bc D threshold -3/200 negative pivots 1 min |pivot| lower 7.226372586270532 max pivot interval width 3.741479124188e-23
+parity 1 bc N threshold -69/5000 negative pivots 1 min |pivot| lower 0.3335528099467407 max pivot interval width 4.61123438302e-24
+parity 1 bc D threshold 3/200 negative pivots 1 min |pivot| lower 32.71103192905899 max pivot interval width 1.3806071139e-25
+parity 1 bc N threshold 81/5000 negative pivots 1 min |pivot| lower 0.28505521302484066 max pivot interval width 1.6656999302e-25
+parity 0 bc D threshold -3/200 negative pivots 1 min |pivot| lower 21.6724494084113 max pivot interval width 1.59642993428e-24
+parity 0 bc N threshold -69/5000 negative pivots 1 min |pivot| lower 0.333552809212592 max pivot interval width 5.85672494292e-24
+parity 0 bc D threshold 3/200 negative pivots 2 min |pivot| lower 0.29523622537019883 max pivot interval width 8.917051406178589e-16
+parity 0 bc N threshold 81/5000 negative pivots 2 min |pivot| lower 0.2850568622950781 max pivot interval width 5.059669893586174e-19
+CERTIFIED: continuum counts below -.015,+.015: sector even/odd 1,1; odd/even 1,2.
+
+>>> Article_4_equal_D_v1.2: check_existence.py 
+endpoint/center 0.95002246397 res 3.620063484144383e-08 sup 0.2454522442360509 0.16439669859650805 Q E 0.7660205752856227 0.7635769724039552 G 0.035840218019390774
+CERTIFIED B existence: H1 radius 6e-06 contraction 0.057 gap 0.0144
+CERTIFIED D_B interval 0.8191843033715713 0.819239321157677
+CERTIFIED matching: E_A endpoints 0.8186257125750097 0.8195584730824357 Q_A interval 0.824119264560134 0.8250703007960196
+CERTIFIED A: L_a > .004 I, Q_omega < 0, M_A > 0.
+
+>>> Article_4_equal_D_v1.2: check_signs.py 
+N A G FA D Q E 0.8063183812354696 0.31317056801986437 0.035840218019390774 0.013908709965167302 0.8192118122646241 0.7660205752856227 0.7635769724039552
+q res 4.817040079702941e-06 norm 10.372541786872583 H1 norm 10.805486778653403 source 1.706149764099933 ip -14.085078818394354 slope -13.278760437158885
+p res 6.112190964647447e-07 norm 3.8349319842236005 H1 norm 3.9855683196840563 source 0.5804050508462362 ip -2.090939997260537 slope -1.2717281849959126
+CERTIFIED POINT q -14.107915963825551 -12.449604910492218 error 0.8291555266666667
+CERTIFIED POINT p -1.378825258329246 -1.1646311116625792 error 0.10709707333333333
+
+>>> Article_4_equal_D_stiffness_v0.8/center_phase_certificate: gap.py 
+exact global row-norm bound < 7; exterior V > .05; actual bounds (display): 2.5178353450590416 0.13781880437038863
+parity 1 bc D threshold -3/200 negative pivots 1 min |pivot| lower 18.374319314947037 max pivot interval width 1.3582104844e-25
+parity 1 bc N threshold -69/5000 negative pivots 1 min |pivot| lower 0.3893829781172257 max pivot interval width 6.203696404e-26
+parity 1 bc D threshold 3/200 negative pivots 1 min |pivot| lower 17.174254850536855 max pivot interval width 1.5754341194e-25
+parity 1 bc N threshold 81/5000 negative pivots 1 min |pivot| lower 0.3487391518741025 max pivot interval width 8.271710663e-26
+parity 0 bc D threshold -3/200 negative pivots 1 min |pivot| lower 28.940608679517197 max pivot interval width 5.6871028706e-25
+parity 0 bc N threshold -69/5000 negative pivots 1 min |pivot| lower 0.3893829780938832 max pivot interval width 4.62400310732e-24
+parity 0 bc D threshold 3/200 negative pivots 2 min |pivot| lower 11.657214727729736 max pivot interval width 2.9820321061264226e-18
+parity 0 bc N threshold 81/5000 negative pivots 2 min |pivot| lower 0.3487391534929832 max pivot interval width 7.269124304448734e-20
+CERTIFIED: continuum counts below -.015,+.015: sector even/odd 1,1; odd/even 1,2.
+
+>>> Article_4_equal_D_stiffness_v0.8/center_phase_certificate: check_existence.py 
+endpoint/center 0.92853712668226 res 2.8638148223119062e-08 sup 0.3142521429585203 0.17842679906009593 Q E 1.0579712924366476 1.0378137551763924 G 0.055448131184950476
+CERTIFIED B existence: H1 radius 6e-06 contraction 0.072 gap 0.01428
+CERTIFIED f>0 on [0,10]: rational lower bound 0.05753128235803567 tail coefficient lower 0.12421880437265265
+
+>>> Article_4_equal_D_stiffness_v0.8/center_phase_certificate: check_signs.py 
+N A G FA D Q E 1.1393957893927908 0.36975800229786115 0.055448131184950476 0.024589914126656558 1.1361734116830184 1.0579712924366476 1.0378137551763924
+q res 7.201915273822231e-07 norm 11.426959371930076 H1 norm 12.205069484480612 source 1.9822871880647785 ip -14.2950126684347 slope -13.15561687904191
+p res 5.652113396305336e-07 norm 4.153720103689166 H1 norm 4.415916727900155 source 0.8031009046484627 ip -3.0577635937566052 slope -1.9215901820735866
+CERTIFIED D enclosure 1.1361014116830184 1.1362454116830185
+CERTIFIED POINT q -14.317264441823006 -11.993969316260811 error 1.161647562781098
+REPORT comparison 0.000735558176992967 0.0009693162608109546
+CERTIFIED POINT p -2.094715585434931 -1.748464778712242 error 0.17312540336134455
+REPORT comparison 0.0002844145650688657 0.0004647787122420586
+
+>>> Article_4_equal_D_stiffness_v0.8/branch_certificate: check_segment.py 0
+node residuals 1.1226729675458143e-07 1.1150374669354523e-07 1.1178702028799136e-07
+third derivative L2 bound 3.27603339077916e-08
+residual upper estimate 1.4251814320374623e-07
+field bounds 0.317390663115 0.178945271002 t derivative bounds 0.000389747329 0.000161865606
+min f [0,10] 0.05665066271219836 tail 0.057094930174 0.04671999717
+midpoint potential perturbation upper bound 0.009368093968546489
+CERTIFIED predictor residual < 1.55e-7; potential perturbation < .01; positivity and tail bounds with radius 25e-6
+
+>>> Article_4_equal_D_stiffness_v0.8/branch_certificate: gap_segment.py 0
+exact global row-norm bound < 7; exterior V > .1; actual bounds (display): 2.554378701631678 0.13936111370898718
+parity 1 bc D threshold -3/125 negative pivots 1 min |pivot| lower 2.1242399230528206 max pivot interval width 3.156759467992e-23
+parity 1 bc N threshold -57/2500 negative pivots 1 min |pivot| lower 0.40269275642953806 max pivot interval width 1.4696795605e-25
+parity 1 bc D threshold 3/125 negative pivots 1 min |pivot| lower 23.905718345431975 max pivot interval width 2.0647411278e-25
+parity 1 bc N threshold 63/2500 negative pivots 1 min |pivot| lower 0.3378776031951561 max pivot interval width 1.9491325924e-25
+parity 0 bc D threshold -2/25 negative pivots 1 min |pivot| lower 9.664726715973057 max pivot interval width 6.02689299384e-24
+parity 0 bc N threshold -197/2500 negative pivots 1 min |pivot| lower 0.46707786654769745 max pivot interval width 5.2810592109e-25
+parity 0 bc D threshold 2/25 negative pivots 2 min |pivot| lower 3.397694738102047 max pivot interval width 8.690356393108689e-19
+parity 0 bc N threshold 203/2500 negative pivots 2 min |pivot| lower 0.24116626438258063 max pivot interval width 2.58634292521513e-21
+CERTIFIED: continuum counts below +/- .024 (even/odd), +/- .08 (odd/even): sector even/odd 1,1; odd/even 1,2.
+
+>>> Article_4_equal_D_stiffness_v0.8/branch_certificate: check_segment.py 1
+node residuals 1.1178702028799136e-07 1.1199822033389958e-07 1.1230190539886487e-07
+third derivative L2 bound 3.2879041460708674e-08
+residual upper estimate 1.4256931784596166e-07
+field bounds 0.316738718817 0.178838208926 t derivative bounds 0.000389715555 0.000162203592
+min f [0,10] 0.0568328256434993 tail 0.057277863103 0.046813894229
+midpoint potential perturbation upper bound 0.009361309491979239
+CERTIFIED predictor residual < 1.55e-7; potential perturbation < .01; positivity and tail bounds with radius 25e-6
+
+>>> Article_4_equal_D_stiffness_v0.8/branch_certificate: gap_segment.py 1
+exact global row-norm bound < 7; exterior V > .1; actual bounds (display): 2.545914093269776 0.13900390974641874
+parity 1 bc D threshold -3/125 negative pivots 1 min |pivot| lower 30.74234280715426 max pivot interval width 6.257969632e-26
+parity 1 bc N threshold -57/2500 negative pivots 1 min |pivot| lower 0.40224899081360793 max pivot interval width 6.825288505e-25
+parity 1 bc D threshold 3/125 negative pivots 1 min |pivot| lower 18.415140444966497 max pivot interval width 1.2082227056e-25
+parity 1 bc N threshold 63/2500 negative pivots 1 min |pivot| lower 0.33734858620767233 max pivot interval width 1.1232193227e-25
+parity 0 bc D threshold -2/25 negative pivots 1 min |pivot| lower 1.616566266229538 max pivot interval width 2.3490612797918e-22
+parity 0 bc N threshold -197/2500 negative pivots 1 min |pivot| lower 0.46669532612639425 max pivot interval width 9.3404671057e-25
+parity 0 bc D threshold 2/25 negative pivots 2 min |pivot| lower 22.384066540226645 max pivot interval width 2.63912415114449e-21
+parity 0 bc N threshold 203/2500 negative pivots 2 min |pivot| lower 0.24042454766539542 max pivot interval width 5.492989175391914e-18
+CERTIFIED: continuum counts below +/- .024 (even/odd), +/- .08 (odd/even): sector even/odd 1,1; odd/even 1,2.
+
+>>> Article_4_equal_D_stiffness_v0.8/branch_certificate: check_segment.py 2
+node residuals 1.1230190539886487e-07 1.120415946964347e-07 1.123128499853879e-07
+third derivative L2 bound 3.2996456600292706e-08
+residual upper estimate 1.4259082625508772e-07
+field bounds 0.316087697921 0.178730913433 t derivative bounds 0.000389675008 0.000162538764
+min f [0,10] 0.05701529984390563 tail 0.057461093686 0.046907758499
+midpoint potential perturbation upper bound 0.009354729881668451
+CERTIFIED predictor residual < 1.55e-7; potential perturbation < .01; positivity and tail bounds with radius 25e-6
+
+>>> Article_4_equal_D_stiffness_v0.8/branch_certificate: gap_segment.py 2
+exact global row-norm bound < 7; exterior V > .1; actual bounds (display): 2.5374441561068544 0.13864663167134783
+parity 1 bc D threshold -3/125 negative pivots 1 min |pivot| lower 13.364365616193782 max pivot interval width 4.2544539197e-25
+parity 1 bc N threshold -57/2500 negative pivots 1 min |pivot| lower 0.40180464286863493 max pivot interval width 4.082503264e-26
+parity 1 bc D threshold 3/125 negative pivots 1 min |pivot| lower 28.444624469459082 max pivot interval width 1.5950466475e-25
+parity 1 bc N threshold 63/2500 negative pivots 1 min |pivot| lower 0.33681862798056983 max pivot interval width 3.3316642245e-25
+parity 0 bc D threshold -2/25 negative pivots 1 min |pivot| lower 5.337972776288872 max pivot interval width 8.039665413652e-23
+parity 0 bc N threshold -197/2500 negative pivots 1 min |pivot| lower 0.46631239242388417 max pivot interval width 2.18585387308e-24
+parity 0 bc D threshold 2/25 negative pivots 2 min |pivot| lower 5.950257943073577 max pivot interval width 4.705623004040471e-19
+parity 0 bc N threshold 203/2500 negative pivots 2 min |pivot| lower 0.23968038110571444 max pivot interval width 1.68094608025699e-21
+CERTIFIED: continuum counts below +/- .024 (even/odd), +/- .08 (odd/even): sector even/odd 1,1; odd/even 1,2.
+
+>>> Article_4_equal_D_stiffness_v0.8/branch_certificate: check_segment.py 3
+node residuals 1.123128499853879e-07 1.1254240077001674e-07 1.1177611457390946e-07
+third derivative L2 bound 3.3112226879583317e-08
+residual upper estimate 1.4288548275449314e-07
+field bounds 0.315436629109 0.178623622707 t derivative bounds 0.000389626379 0.000162875831
+min f [0,10] 0.057198073537025655 tail 0.057644609751 0.047001576513
+midpoint potential perturbation upper bound 0.009347688003157096
+CERTIFIED predictor residual < 1.55e-7; potential perturbation < .01; positivity and tail bounds with radius 25e-6
+
+>>> Article_4_equal_D_stiffness_v0.8/branch_certificate: gap_segment.py 3
+exact global row-norm bound < 7; exterior V > .1; actual bounds (display): 2.5289683733924915 0.13828927948377434
+parity 1 bc D threshold -3/125 negative pivots 1 min |pivot| lower 22.523429730380215 max pivot interval width 2.7449201892e-25
+parity 1 bc N threshold -57/2500 negative pivots 1 min |pivot| lower 0.4013597106605193 max pivot interval width 2.2495625572455e-22
+parity 1 bc D threshold 3/125 negative pivots 1 min |pivot| lower 17.07723681086912 max pivot interval width 1.6666736899e-25
+parity 1 bc N threshold 63/2500 negative pivots 1 min |pivot| lower 0.3362877239538999 max pivot interval width 9.084341746e-26
+parity 0 bc D threshold -2/25 negative pivots 1 min |pivot| lower 11.394065624704563 max pivot interval width 7.60427521877e-24
+parity 0 bc N threshold -197/2500 negative pivots 1 min |pivot| lower 0.46592906447048943 max pivot interval width 1.062762218074e-23
+parity 0 bc D threshold 2/25 negative pivots 2 min |pivot| lower 19.036337436705878 max pivot interval width 4.47795228456959e-21
+parity 0 bc N threshold 203/2500 negative pivots 2 min |pivot| lower 0.23893374181730523 max pivot interval width 6.159458793541722e-17
+CERTIFIED: continuum counts below +/- .024 (even/odd), +/- .08 (odd/even): sector even/odd 1,1; odd/even 1,2.
+
+>>> Article_4_equal_D_stiffness_v0.8/branch_certificate: check_segment.py 4
+node residuals 1.1177611457390946e-07 1.1205458011004872e-07 1.1233801913750788e-07
+third derivative L2 bound 3.322677976948714e-08
+residual upper estimate 1.42637642573184e-07
+field bounds 0.314785525833 0.178515879063 t derivative bounds 0.000389567897 0.00016321241
+min f [0,10] 0.05738113461995086 tail 0.057828398796 0.047095334453
+midpoint potential perturbation upper bound 0.009340871627286194
+CERTIFIED predictor residual < 1.55e-7; potential perturbation < .01; positivity and tail bounds with radius 25e-6
+
+>>> Article_4_equal_D_stiffness_v0.8/branch_certificate: gap_segment.py 4
+exact global row-norm bound < 7; exterior V > .1; actual bounds (display): 2.520514400686073 0.13793185318369813
+parity 1 bc D threshold -3/125 negative pivots 1 min |pivot| lower 24.41652701228 max pivot interval width 5.311837369e-26
+parity 1 bc N threshold -57/2500 negative pivots 1 min |pivot| lower 0.4009141922440268 max pivot interval width 1.0879222897e-25
+parity 1 bc D threshold 3/125 negative pivots 1 min |pivot| lower 32.023567176614016 max pivot interval width 1.3252883003e-25
+parity 1 bc N threshold 63/2500 negative pivots 1 min |pivot| lower 0.33575586947776287 max pivot interval width 5.725959116e-25
+parity 0 bc D threshold -2/25 negative pivots 1 min |pivot| lower 16.704242963430303 max pivot interval width 1.06303912292e-24
+parity 0 bc N threshold -197/2500 negative pivots 1 min |pivot| lower 0.46554534129233854 max pivot interval width 2.3404596955377e-21
+parity 0 bc D threshold 2/25 negative pivots 2 min |pivot| lower 5.409508174454662 max pivot interval width 7.602334937133194e-19
+parity 0 bc N threshold 203/2500 negative pivots 2 min |pivot| lower 0.2381846065506854 max pivot interval width 6.40946236955536e-21
+CERTIFIED: continuum counts below +/- .024 (even/odd), +/- .08 (odd/even): sector even/odd 1,1; odd/even 1,2.
+
+>>> Article_4_equal_D_stiffness_v0.8/branch_certificate: check_segment.py 5
+node residuals 1.1233801913750788e-07 1.1260508997174062e-07 1.1237648461804095e-07
+third derivative L2 bound 3.3339625925091e-08
+residual upper estimate 1.4297900419301519e-07
+field bounds 0.314135193404 0.178408209022 t derivative bounds 0.000389501228 0.00016354593
+min f [0,10] 0.05756447066180008 tail 0.058012447985 0.047189018155
+midpoint potential perturbation upper bound 0.009333650381963942
+CERTIFIED predictor residual < 1.55e-7; potential perturbation < .01; positivity and tail bounds with radius 25e-6
+
+>>> Article_4_equal_D_stiffness_v0.8/branch_certificate: gap_segment.py 5
+exact global row-norm bound < 7; exterior V > .1; actual bounds (display): 2.5120411203095414 0.13757435277111918
+parity 1 bc D threshold -3/125 negative pivots 1 min |pivot| lower 1.9236600447937189 max pivot interval width 7.215599482717e-23
+parity 1 bc N threshold -57/2500 negative pivots 1 min |pivot| lower 0.40046808566269837 max pivot interval width 1.1840520243e-25
+parity 1 bc D threshold 3/125 negative pivots 1 min |pivot| lower 16.123616139048757 max pivot interval width 2.0775171182e-25
+parity 1 bc N threshold 63/2500 negative pivots 1 min |pivot| lower 0.3352230597750128 max pivot interval width 8.08806545e-26
+parity 0 bc D threshold -2/25 negative pivots 1 min |pivot| lower 21.38929422013307 max pivot interval width 4.0998810605e-25
+parity 0 bc N threshold -197/2500 negative pivots 1 min |pivot| lower 0.4651612219113408 max pivot interval width 3.7590906618384e-22
+parity 0 bc D threshold 2/25 negative pivots 2 min |pivot| lower 2.770076030860478 max pivot interval width 1.1786318161730604e-17
+parity 0 bc N threshold 203/2500 negative pivots 2 min |pivot| lower 0.23743295168499473 max pivot interval width 1.986274138353115e-20
+CERTIFIED: continuum counts below +/- .024 (even/odd), +/- .08 (odd/even): sector even/odd 1,1; odd/even 1,2.
+
+>>> Article_4_equal_D_stiffness_v0.8/branch_certificate: check_segment.py 6
+node residuals 1.1237648461804095e-07 1.1265575328559257e-07 1.1287364956215342e-07
+third derivative L2 bound 3.345093977640987e-08
+residual upper estimate 1.4332212460445242e-07
+field bounds 0.313485070786 0.178300229841 t derivative bounds 0.000389424968 0.000163877985
+min f [0,10] 0.05774806889933571 tail 0.058196744143 0.0472826131
+midpoint potential perturbation upper bound 0.00932650317329887
+CERTIFIED predictor residual < 1.55e-7; potential perturbation < .01; positivity and tail bounds with radius 25e-6
+
+>>> Article_4_equal_D_stiffness_v0.8/branch_certificate: gap_segment.py 6
+exact global row-norm bound < 7; exterior V > .1; actual bounds (display): 2.5035882780140986 0.1372167782460373
+parity 1 bc D threshold -3/125 negative pivots 1 min |pivot| lower 32.669769464519305 max pivot interval width 8.61505936e-26
+parity 1 bc N threshold -57/2500 negative pivots 1 min |pivot| lower 0.4000213889487586 max pivot interval width 1.68180391518e-24
+parity 1 bc D threshold 3/125 negative pivots 1 min |pivot| lower 34.424653424566074 max pivot interval width 1.2362972674e-25
+parity 1 bc N threshold 63/2500 negative pivots 1 min |pivot| lower 0.33468928986883717 max pivot interval width 9.6768088756e-25
+parity 0 bc D threshold -2/25 negative pivots 1 min |pivot| lower 25.546008229518982 max pivot interval width 2.0263654065e-25
+parity 0 bc N threshold -197/2500 negative pivots 1 min |pivot| lower 0.4647767053451605 max pivot interval width 3.59587553328e-24
+parity 0 bc D threshold 2/25 negative pivots 2 min |pivot| lower 14.5405836774575 max pivot interval width 9.75065813700026e-21
+parity 0 bc N threshold 203/2500 negative pivots 2 min |pivot| lower 0.23667875321963253 max pivot interval width 2.1676750788778184e-17
+CERTIFIED: continuum counts below +/- .024 (even/odd), +/- .08 (odd/even): sector even/odd 1,1; odd/even 1,2.
+
+>>> Article_4_equal_D_stiffness_v0.8/branch_certificate: check_segment.py 7
+node residuals 1.1287364956215342e-07 1.1208695523418956e-07 1.1230839895797366e-07
+third derivative L2 bound 3.3560684745323657e-08
+residual upper estimate 1.4332944093571336e-07
+field bounds 0.312834943472 0.178191945025 t derivative bounds 0.000389338675 0.000164212492
+min f [0,10] 0.05793191623166437 tail 0.058381273756 0.047376104405
+midpoint potential perturbation upper bound 0.00931908454873812
+CERTIFIED predictor residual < 1.55e-7; potential perturbation < .01; positivity and tail bounds with radius 25e-6
+
+>>> Article_4_equal_D_stiffness_v0.8/branch_certificate: gap_segment.py 7
+exact global row-norm bound < 7; exterior V > .1; actual bounds (display): 2.495130789636535 0.13685912960845248
+parity 1 bc D threshold -3/125 negative pivots 1 min |pivot| lower 17.557450662450286 max pivot interval width 1.656035997e-25
+parity 1 bc N threshold -57/2500 negative pivots 1 min |pivot| lower 0.399574100123024 max pivot interval width 5.213928309e-26
+parity 1 bc D threshold 3/125 negative pivots 1 min |pivot| lower 15.587732627269007 max pivot interval width 2.5377525923e-25
+parity 1 bc N threshold 63/2500 negative pivots 1 min |pivot| lower 0.3341545544288418 max pivot interval width 7.490751841e-26
+parity 0 bc D threshold -2/25 negative pivots 1 min |pivot| lower 29.252768897582012 max pivot interval width 2.2192020843e-25
+parity 0 bc N threshold -197/2500 negative pivots 1 min |pivot| lower 0.46439179060719105 max pivot interval width 7.3928388354e-25
+parity 0 bc D threshold 2/25 negative pivots 2 min |pivot| lower 4.928754772060782 max pivot interval width 1.9516516166624042e-19
+parity 0 bc N threshold 203/2500 negative pivots 2 min |pivot| lower 0.23592198676565163 max pivot interval width 3.61664124078255e-21
+CERTIFIED: continuum counts below +/- .024 (even/odd), +/- .08 (odd/even): sector even/odd 1,1; odd/even 1,2.
+
+>>> Article_4_equal_D_stiffness_v0.8/branch_certificate: check_branch_bounds.py 
+uniform H1 inverse bound 105 contraction factor 0.315 ball map radius bound 2.415e-05
+exact branch gaps Q,P 0.011 0.067
+endpoint omega 0.92761 Q 1.0700709776645505 1.070210120324063 D 1.1490730366849857 1.1496730366849857
+endpoint omega 0.92915 Q 1.0498267167009603 1.0499660903623977 D 1.1271163026010234 1.1277163026010235
+central rational profile vs branch predictor H1 difference 1.0138369199148157e-09
+CERTIFIED: endpoint Q bracket covers [1.05,1.07]; exact central solution lies in branch uniqueness ball.
+
+>>> Article_4_equal_D_stiffness_v0.8/crossing_certificate: check_D_brackets.py 
+uniform H1 inverse bound 105 contraction factor 0.315 ball map radius bound 2.415e-05
+exact branch gaps Q,P 0.011 0.067
+endpoint omega 0.92761 Q 1.0700709776645505 1.070210120324063 D 1.1490730366849857 1.1496730366849857
+endpoint omega 0.92915 Q 1.0498267167009603 1.0499660903623977 D 1.1271163026010234 1.1277163026010235
+central rational profile vs branch predictor H1 difference 1.0138369199148157e-09
+CERTIFIED: endpoint Q bracket covers [1.05,1.07]; exact central solution lies in branch uniqueness ball.
+
+>>> Article_4_equal_D_stiffness_v0.8/crossing_certificate: check_B_endpoints.py 0
+exact global row-norm bound < 7; exterior V > .1; actual bounds (display): 2.5586202653412102 0.139539687898083
+parity 1 bc D threshold -3/125 negative pivots 1 min |pivot| lower 33.66718115666452 max pivot interval width 1.0031621886e-25
+parity 1 bc N threshold -57/2500 negative pivots 1 min |pivot| lower 0.4029144214654955 max pivot interval width 1.577811722096e-23
+parity 1 bc D threshold 3/125 negative pivots 1 min |pivot| lower 29.96303640522133 max pivot interval width 4.418283311e-26
+parity 1 bc N threshold 63/2500 negative pivots 1 min |pivot| lower 0.33814176012970604 max pivot interval width 3.4208551131756e-22
+parity 0 bc N threshold -457/2500 negative pivots 0 min |pivot| lower 0.5677508615552371 max pivot interval width 8.159933e-29
+parity 0 bc D threshold -363/2000 negative pivots 1 min |pivot| lower 16.300497033792333 max pivot interval width 2.9705025044764e-22
+CERTIFIED endpoint 0 radius 9e-06 lambda B interval -0.18508 -0.18042
+
+>>> Article_4_equal_D_stiffness_v0.8/crossing_certificate: check_B_endpoints.py 16
+exact global row-norm bound < 7; exterior V > .1; actual bounds (display): 2.4909036917571696 0.1366802774974714
+parity 1 bc D threshold -3/125 negative pivots 1 min |pivot| lower 30.518402152495792 max pivot interval width 6.153704815e-26
+parity 1 bc N threshold -57/2500 negative pivots 1 min |pivot| lower 0.3993502330465964 max pivot interval width 4.4453766128e-25
+parity 1 bc D threshold 3/125 negative pivots 1 min |pivot| lower 27.182784381602744 max pivot interval width 3.654653252e-26
+parity 1 bc N threshold 63/2500 negative pivots 1 min |pivot| lower 0.33388682279008347 max pivot interval width 1.01946469859e-24
+parity 0 bc N threshold -1801/10000 negative pivots 0 min |pivot| lower 0.5628335314551668 max pivot interval width 5.319427e-29
+parity 0 bc D threshold -179/1000 negative pivots 1 min |pivot| lower 23.52956677070289 max pivot interval width 2.0192739432852e-22
+CERTIFIED endpoint 16 radius 9e-06 lambda B interval -0.18238 -0.17792
+
+>>> Article_4_equal_D_stiffness_v0.8/crossing_certificate: check_A_endpoints.py 0
+D-matched A k interval 0.26055 0.26068
+bound 0 bc N threshold -0.19159 negative pivots 0 min pivot 0.6645225012889202
+bound 1 bc D threshold -0.1885 negative pivots 1 min pivot 42.45610971991095
+CERTIFIED A lambda -0.1916 -0.1885 difference A-B -0.01118 -0.00342
+
+>>> Article_4_equal_D_stiffness_v0.8/crossing_certificate: check_A_endpoints.py 16
+D-matched A k interval 0.25655 0.25668
+bound 0 bc N threshold -0.17609 negative pivots 0 min pivot 0.6527558061632195
+bound 1 bc D threshold -0.173 negative pivots 1 min pivot 72.70031875310102
+CERTIFIED A lambda -0.1761 -0.173 difference A-B 0.00182 0.00938
+
+>>> Article_4_equal_D_stiffness_v0.8/crossing_certificate: check_uniform_D.py 
+0 D interval 1.12049445750224 1.1755162644378911
+1 D interval 1.1177578433280775 1.1727785112556772
+2 D interval 1.1150187777170553 1.1700383061239894
+3 D interval 1.1122772506680196 1.1672956390392448
+4 D interval 1.1095332526888957 1.1645505005071524
+5 D interval 1.106786774814162 1.1618028815601946
+6 D interval 1.1040378086226956 1.1590527737754794
+7 D interval 1.1012863462560332 1.156300169293009
+E(.25), E(.27) 1.091704120144992 1.0917041201449922 1.2021877721286647 1.202187772128665
+CERTIFIED: all D_B lie in continuous monotone A energy range
+
+>>> Article_4_equal_D_stiffness_v0.8/narrowed_crossing: check_D_nodes.py 
+uniform H1 inverse bound 105 contraction factor 0.315 ball map radius bound 2.415e-05
+exact branch gaps Q,P 0.011 0.067
+endpoint omega 0.9281875 Q 1.0625418415210723 1.0625919637964387 D 1.1410498017044792 1.1412658017044792
+CERTIFIED D 6 1.141049 1.141266
+endpoint omega 0.92886125 Q 1.0536787723806194 1.0537289310385949 D 1.1314372911990875 1.1316532911990875
+CERTIFIED D 13 1.131437 1.131654
+
+>>> Article_4_equal_D_stiffness_v0.8/narrowed_crossing: check_B_nodes.py 6
+exact global row-norm bound < 3; exterior V > .1; actual bounds (display): 2.533212172633492 0.1384679648416239
+parity 1 bc D threshold -3/125 negative pivots 1 min |pivot| lower 27.655481832608576 max pivot interval width 4.379288868e-26
+parity 1 bc N threshold -237/10000 negative pivots 1 min |pivot| lower 0.40270126302413767 max pivot interval width 1.0291485216e-25
+parity 1 bc D threshold 3/125 negative pivots 1 min |pivot| lower 0.32998832286925506 max pivot interval width 1.25850286287358e-21
+parity 1 bc N threshold 243/10000 negative pivots 1 min |pivot| lower 0.3378877443550936 max pivot interval width 5.3785962494e-25
+parity 0 bc N threshold -227/1250 negative pivots 0 min |pivot| lower 0.5657466736425668 max pivot interval width 1.1930639e-28
+parity 0 bc D threshold -3623/20000 negative pivots 1 min |pivot| lower 8.603990957709774 max pivot interval width 2.49046037853037e-21
+CERTIFIED endpoint 6 radius 9e-06 lambda B interval -0.18298 -0.18007
+
+>>> Article_4_equal_D_stiffness_v0.8/narrowed_crossing: check_B_nodes.py 13
+exact global row-norm bound < 3; exterior V > .1; actual bounds (display): 2.5035882780140986 0.1372167782460373
+parity 1 bc D threshold -3/125 negative pivots 1 min |pivot| lower 32.669769464519305 max pivot interval width 8.61505936e-26
+parity 1 bc N threshold -237/10000 negative pivots 1 min |pivot| lower 0.4011447561401148 max pivot interval width 4.174785365e-26
+parity 1 bc D threshold 3/125 negative pivots 1 min |pivot| lower 34.424653424566074 max pivot interval width 1.2362972674e-25
+parity 1 bc N threshold 243/10000 negative pivots 1 min |pivot| lower 0.3360311511148003 max pivot interval width 5.298077381e-26
+parity 0 bc N threshold -3607/20000 negative pivots 0 min |pivot| lower 0.5635318015652339 max pivot interval width 1.1361974e-28
+parity 0 bc D threshold -1799/10000 negative pivots 1 min |pivot| lower 37.557133426469086 max pivot interval width 1.458514802703e-22
+CERTIFIED endpoint 13 radius 9e-06 lambda B interval -0.18173 -0.17882
+
+>>> Article_4_equal_D_stiffness_v0.8/narrowed_crossing: check_A_nodes.py 6
+D-matched A k interval 0.2591 0.25915
+bound 0 bc N threshold -0.18489 negative pivots 0 min pivot 0.6594620152158504
+bound 1 bc D threshold -0.1835 negative pivots 1 min pivot 4.299056672762921
+CERTIFIED A lambda -0.1849 -0.1835 difference A-B -0.00483 -0.00052
+
+>>> Article_4_equal_D_stiffness_v0.8/narrowed_crossing: check_A_nodes.py 13
+D-matched A k interval 0.25735 0.2574
+bound 0 bc N threshold -0.17799 negative pivots 0 min pivot 0.6542095567085309
+bound 1 bc D threshold -0.1768 negative pivots 1 min pivot 96.39246911492114
+CERTIFIED A lambda -0.178 -0.1768 difference A-B 0.00082 0.00493
+
+>>> Article_4_equal_D_stiffness_v0.8/narrowed_crossing: check_A_charge.py 
+CERTIFIED analytic odd-a gap >= 0.02674375
+N upper bound 1.2657366890419233 Q_k positive, hence Q_omega negative
+
+>>> Article_4_equal_D_stiffness_v0.8/uniform_response: check_midpoint_uniform.py 7
+N A G FA D Q E 1.1432954057010454 0.3701126001153012 0.05571661855948707 0.02471997962176998 1.1397864448536321 1.0613025465619377 1.040906526366553
+q res 7.22982986241163e-07 norm 11.413324828323939 H1 norm 12.193114661949783 source 1.9851346632478766 ip -14.2825620342929 slope -13.139266628591853
+p res 5.680500928663078e-07 norm 4.155102635647485 H1 norm 4.418901571053198 source 0.8057189950695243 ip -3.0679301745936938 slope -1.9281437297400617
+uniform D 1.1295807467680195 1.1499921429392448
+UNIFORM q -17.351669860938728 -8.926863396244979 error 4.212403232346875
+UNIFORM p -2.3527219267283743 -1.503565532751749 error 0.4245781969883127
+
+>>> Article_4_equal_D_stiffness_v0.8/uniform_response: check_midpoint_uniform.py 9
+N A G FA D Q E 1.1403329304581695 0.36984356674459146 0.05551256134189396 0.024621154786251695 1.1370418765980241 1.0587720430233118 1.038557257453018
+q res 7.193117422081517e-07 norm 11.423724332254997 H1 norm 12.202242807878097 source 1.9829722097005025 ip -14.292016999380996 slope -13.151684068922826
+p res 5.692016561325584e-07 norm 4.154054107084707 H1 norm 4.416635156051849 source 0.8037299778837581 ip -3.060207545925856 slope -1.9231656693278318
+uniform D 1.1268367487888957 1.1472470044071525
+UNIFORM q -17.36408504606193 -8.93928309178372 error 4.212400977139106
+UNIFORM p -2.347743106328642 -1.498588232327022 error 0.4245774370008099
+
+>>> Article_4_equal_D_stiffness_v0.8/uniform_response: check_midpoint_uniform.py 11
+N A G FA D Q E 1.137369106499397 0.36957219578301154 0.05530899147647906 0.024522387225614943 1.1342948281871783 1.0562391464214118 1.0362052792847192
+q res 7.220576077417148e-07 norm 11.43386436646045 H1 norm 12.211081095360726 source 1.98080416781492 ip -14.301498259364747 slope -13.16412915286535
+p res 5.652305296150842e-07 norm 4.152993908058846 H1 norm 4.414360547436192 source 0.8017406646591648 ip -3.0524765677421217 slope -1.9181817395549434
+uniform D 1.124090270914162 1.1444993854601946
+UNIFORM q -17.37652787573197 -8.951730429998728 error 4.212398722866622
+UNIFORM p -2.342758416387281 -1.4936050627226056 error 0.4245766768323377
+
+>>> Article_4_equal_D_stiffness_v0.8/uniform_response: check_midpoint_uniform.py 13
+N A G FA D Q E 1.134403929230127 0.3692984479410755 0.0551059094244017 0.02442367623647138 1.1315452911990875 1.0537038517096071 1.0338505862532026
+q res 7.183876361390304e-07 norm 11.44373908308755 H1 norm 12.219623275019137 source 1.978630513086059 ip -14.311002939918085 slope -13.176599010687957
+p res 5.691003471041533e-07 norm 4.151921723609268 H1 norm 4.412077449669912 source 0.7997510521677959 ip -3.0447370493099792 slope -1.9131917581108917
+uniform D 1.1213413047226957 1.1417492776754796
+UNIFORM q -17.3889954802168 -8.964202541159116 error 4.212396469528841
+UNIFORM p -2.3377676745928544 -1.4886158416289292 error 0.4245759164819627
+
+>>> Article_4_equal_D_stiffness_v0.8/uniform_response: check_A_uniform.py 
+0 0.2555 0.256 M -1.373511198926187 -1.2809392730866815 res2 8.992009137408501e-05
+1 0.256 0.2565 M -1.3594002482686967 -1.2675419844046856 res2 8.963656567457834e-05
+2 0.2565 0.257 M -1.3455289398706534 -1.2543660275430741 res2 8.93668487774101e-05
+3 0.257 0.2575 M -1.331890495505325 -1.2414052011892103 res2 8.911060535839921e-05
+4 0.2575 0.258 M -1.318478376885937 -1.2286535298092556 res2 8.886737743222786e-05
+5 0.258 0.2585 M -1.305286289056889 -1.2161052392742566 res2 8.86369674928806e-05
+6 0.2585 0.259 M -1.2923081523423772 -1.2037547650135527 res2 8.841897062136577e-05
+7 0.259 0.2595 M -1.2795381038026663 -1.1915967317873444 res2 8.821309019071875e-05
+8 0.2595 0.26 M -1.2669704859354725 -1.1796259470917165 res2 8.801906655893341e-05
+9 0.26 0.2605 M -1.2545998342928346 -1.1678373966931115 res2 8.783660015722167e-05
+10 0.2605 0.261 M -1.2424208703554596 -1.1562262356609643 res2 8.766538640570546e-05
+CERTIFIED A: -1.374 < M_A < -1.156 at all crossings
+CERTIFIED interval separation >= .114
+
+All selected computational certificate checks passed. Analytical PDE/stability arguments require separate review.
+EXIT 0

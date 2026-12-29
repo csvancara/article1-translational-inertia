@@ -1,0 +1,11 @@
+Files differing from the frozen December 28 package after rerunning under the local stack (no input or script changed):
+COMPARISON.md
+logs/a04_branchA.log
+logs/a05_responses.log
+logs/a06_moving.log
+logs/a11_compare.log
+logs/environment.log
+results/a03.json
+results/a04.json
+results/a05.json
+results/a06.json

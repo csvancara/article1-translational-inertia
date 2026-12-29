@@ -1,0 +1,40 @@
+Supplementary check of the full archive v2.1 -- 28 December 2026
+================================================================
+Run by an AI assistant (Claude, Anthropic). Not peer review.
+Supplements Independent_Computational_Reproduction_Article1_2026-12-28.zip
+(SHA-256 66335e9a20b3f226bf2fad2f68b053863dad89d076491b5944a65f0b3999e410), which is unchanged.
+It closes the two items listed there under "Not repeated" that needed the full archive.
+
+Archive : Inertia_Complete_Stability_Audit_v2.1_2026-12-10.zip (16,613,037 bytes)
+SHA-256 : 6e608a8eb1c026c86d6b87909f40286bb21eea5c0be31ee144e6654b23b53035  (recomputed, matches Draft 6.1)
+Python 3.13.18, NumPy 2.5.3, Linux x86_64. All runs on a separate unpacked copy.
+
+1. Manifests
+   SHA256SUMS.txt          204 of 204 OK
+   HANDOFF_SHA256SUMS.txt    6 of   6 OK
+   210 files covered; the only files not listed are the two manifests themselves.
+   Nested manifests: 154/154, 15/15, 20/20, 14/14 OK.
+
+2. supplements/stability_lemmas_v2/check_constants_v2.py
+   Exit code 0; output byte-identical to check_constants_v2.log. Output below.
+   Scope: rational comparisons used by the conditional orbital-stability argument.
+   It does not prove that argument.
+
+3. verify_all.py, one uninterrupted run
+   43 of 43 commands, exit code 0. Output plus the closing line "EXIT 0" is byte-identical to
+   verify_all_full.log, SHA-256 8d792a75d19828b6d1c212948c9f678154190af743d16e5ef236214fbdd0d7b1.
+
+4. Component archives in inputs/ of the reproduction package
+   192 of 192 files byte-identical to the corresponding files of the archive v2.1.
+
+5. No file of the unpacked archive was changed by the runs.
+
+Output of check_constants_v2.py
+-------------------------------
+Analytic A Q_omega upper: -7921/675 -11.734814814814815
+equal_D_A Q block lower 262.08 P block lower 2.16131013473298
+equal_D_B Q block lower 297.506202 P block lower 1.545792
+equal_D_lambda_A Q block lower 262.08 P block lower 1.516672
+equal_D_lambda_B Q block lower 150.2128 P block lower 2.940288
+PASS: common penalty K0=1; beta-block lower >1.5, not an X-norm coercivity constant.
+PASS: selected energy coercivity rational margins.

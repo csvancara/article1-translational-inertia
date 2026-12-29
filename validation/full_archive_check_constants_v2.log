@@ -1,0 +1,7 @@
+Analytic A Q_omega upper: -7921/675 -11.734814814814815
+equal_D_A Q block lower 262.08 P block lower 2.16131013473298
+equal_D_B Q block lower 297.506202 P block lower 1.545792
+equal_D_lambda_A Q block lower 262.08 P block lower 1.516672
+equal_D_lambda_B Q block lower 150.2128 P block lower 2.940288
+PASS: common penalty K0=1; beta-block lower >1.5, not an X-norm coercivity constant.
+PASS: selected energy coercivity rational margins.

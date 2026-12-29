@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite these computational reproducibility materials and the associated manuscript."
+title: "Internal Organization and Differential Translational Inertia in Localized Field Objects — computational reproducibility materials"
+type: dataset
+version: "1.0.0"
+authors:
+  - family-names: Svancara
+    given-names: Clinton
+    orcid: "https://orcid.org/0009-0003-2701-1164"
+  - family-names: Nemirovsky
+    given-names: Mikhail
+    orcid: "https://orcid.org/0009-0005-2572-5301"
+keywords:
+  - differential translational inertia
+  - computer-assisted proof
+  - localized field configurations
+  - reproducibility
+license:
+  - MIT
+  - CC-BY-4.0

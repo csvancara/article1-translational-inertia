@@ -1,0 +1,17 @@
+v12 row bound [6.8796636741684651382865967465516846106 +/- 2.31e-38] exterior V > [0.097457317824833800565503351041321029319 +/- 2.28e-40]
+  charge counts below -/+ 0.015 (lower,upper): [(1, 1), (1, 1)]
+  momentum counts below -/+ 0.015 (lower,upper): [(1, 1), (2, 2)]
+  control: charge count below +0.018 (above the eigenvalue 0.01656) = (2, 2)
+7 row bound [9.0143969164493387298061572288190569725 +/- 2.26e-38] exterior V > [0.13828927948377432869177675815881834203 +/- 5.60e-40]
+  charge counts below -/+ 0.024 (lower,upper): [(1, 1), (1, 1)]
+  momentum counts below -/+ 0.08 (lower,upper): [(1, 1), (2, 2)]
+9 row bound [8.9961369472591495081050573642091156385 +/- 1.86e-38] exterior V > [0.13793185318369814215207327253628463282 +/- 3.21e-39]
+  charge counts below -/+ 0.024 (lower,upper): [(1, 1), (1, 1)]
+  momentum counts below -/+ 0.08 (lower,upper): [(1, 1), (2, 2)]
+11 row bound [8.9778355216937639484090176016862467851 +/- 4.49e-38] exterior V > [0.13757435277111917322034203050485250764 +/- 3.10e-39]
+  charge counts below -/+ 0.024 (lower,upper): [(1, 1), (1, 1)]
+  momentum counts below -/+ 0.08 (lower,upper): [(1, 1), (2, 2)]
+13 row bound [8.9595398232351255058953084957914547862 +/- 1.22e-38] exterior V > [0.13721677824603731779565133304518457049 +/- 2.20e-39]
+  charge counts below -/+ 0.024 (lower,upper): [(1, 1), (1, 1)]
+  momentum counts below -/+ 0.08 (lower,upper): [(1, 1), (2, 2)]
+ALL COUNTS CERTIFIED

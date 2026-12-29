@@ -1,0 +1,7 @@
+{
+ "match": 59,
+ "differs, harmless": 1,
+ "DIFFERS": 1,
+ "differs, same sign": 2,
+ "NOT REPEATED": 2
+}

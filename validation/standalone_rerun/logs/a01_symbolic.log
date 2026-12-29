@@ -1,0 +1,22 @@
+PASS psi_t real part = -V f'
+PASS psi_t imaginary part = -(omega+V theta') f
+PASS a_t = -V a'
+PASS theta' = (g a+omega V)/(1-V^2)
+PASS reduced functional S(omega,V)
+PASS P density = -dS/dV (envelope)
+PASS Q density = -dS/domega (envelope)
+PASS D density = -S_VV at V=0
+PASS b_f = 2 g omega a f
+PASS b_a = g omega f^2
+PASS b_Q = (2 omega f,0)
+PASS R
+PASS T
+PASS C
+PASS stationary f equation
+PASS stationary a equation
+PASS <b,tau> is a total derivative g omega (a f^2)'
+PASS E0 = kinetic/2 + W + omega^2 f^2
+PASS Derrick int W = int(f'^2+a'^2)/2 gives D = E0+g^2 int a^2f^2
+PASS zero-a profile: (f')^2=k^2f^2-f^4/2+f^6/3
+PASS E_A'(k)=omega Q_A'(k)
+21 of 21 symbolic checks passed

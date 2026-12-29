@@ -1,0 +1,44 @@
+Clean-folder run of Independent_Computational_Reproduction_Article1_2026-12-28.zip, 28 December 2026
+Independent_Computational_Reproduction_Article1_2026-12-28.zip: OK
+manifest: 50 of 50 files OK
+inertia_equal_D_certificate_v1.2_2026-12-10.zip: OK
+inertia_equal_D_stiffness_v0.8_2026-12-10.zip: OK
+rest_inertia_orbital_stability_proof_v1.1_2026-12-09.zip: OK
+manifest v12: 15 OK, 0 failed
+manifest equal_D_stiffness_v0.8: 154 OK, 0 failed
+manifest a3: 20 OK, 0 failed
+manifest crossing: 14 OK, 0 failed
+Python 3.13.18
+NumPy 2.5.3
+SciPy 1.18.1
+SymPy 1.14.0
+python-flint 0.9.0
+Linux x86_64
+=== a00_certificates
+exit code 0: 43/43; identical to the certificate's own log: 43/43; identical to the v2.1 log section: 43/43
+=== a01_symbolic
+21 of 21 symbolic checks passed
+=== a02_profiles
+v1.2 min f on [0,10]: 0.07451402179811085
+=== a03_spectra
+16 {'charge': [-0.2156305, 0.025882, 0.1457348], 'momentum': [-0.1795452, 0.0, 0.1171967]} min |parity| 1.0
+=== a04_branchA
+g monotone: True  crossing w = 0.9285373597002807  k = 0.2582167086837346  lambda = -0.18069186944990176  Q_A = 1.150278229227464
+=== a05_responses
+A_.261 {'w': 0.9653388, 'D': 1.15151292, 'M': -1.19342931, 'Qw': -21.22315373, 'Q': 1.1661658, 'border': ['0.0e+00', '2.4e-13'], 'b_tau': 0.0}
+=== a06_moving
+A_cross {'M_formula': -1.261532114, 'M_V1e4': -1.261524055, 'diff_V1e4': 8.059531486e-06, 'diff_V5e5': 2.014894219e-06, 'ratio': 3.999977473, 'M_extrapolated': -1.261532114, 'diff_extrapolated': 1.512967529e-11, 'Q_V': 0.0, 'eta': 6.125460787e-14}
+=== a07_constants
+E_A increasing on [.19,.27]: proved on 200 balls;  .12134 margin: [5.4636181321948287137608245234451e-6 +/- 7.11e-38]
+=== a08_nodes_arb
+  lambda_A-lambda_B in [0.00042289999999999999999999999999999999742 +/- 2.12e-42] [0.0048981000000000000000000000000000000021 +/- 3.12e-41] positive
+=== a09_counts_arb
+ALL COUNTS CERTIFIED
+=== a10_coercivity
+min U_a/a^2 = 0.04062500000010409 (exact 13/320 = 0.040625)
+=== a11_compare
+Totals: match: 59; differs, harmless: 1; DIFFERS: 1; differs, same sign: 2; NOT REPEATED: 2 (65 rows).
+ALL STEPS COMPLETED
+exit code of run_all.sh: 0
+--- files that differ from the frozen package after the run:
+none: logs, results and COMPARISON.md are byte-identical
